@@ -18,7 +18,7 @@
   "devDependencies": {
     "clean-css": "^5.3.3",
     "lighthouse": "^13.5.0",
-    "purgecss": "^7.0.2"
+    "purgecss": "^9.1.0"
   },
   "private": true,
   "overrides": {
